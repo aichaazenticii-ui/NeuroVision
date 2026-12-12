@@ -37,7 +37,7 @@ With 80 test children the 95% interval is about +/-10 points, so these numbers a
 - `report_generator/` LLM report, PDF, factual-consistency checker
 - `examples/` example cards, reports and the 10-child results (add yours)
 
-Paper: see the project paper (link to be added). Status: work in progress, continuing until performance is satisfactory.
+Status: work in progress, continuing until performance is satisfactory.
 
 ## Run it
 
