@@ -1,0 +1,21 @@
+{
+  "case_id": "TEST_002",
+  "video_duration_seconds": 60,
+  "movements": {
+    "repetitive_hand_movements": 1,
+    "body_rocking": 0,
+    "head_movements": 2
+  },
+  "screening_result": {
+    "prediction": "TD",
+    "confidence": 0.85
+  },
+  "shap_target_class": "TD",
+  "shap_output_scale": "probability",
+  "shap_base_value": 0.50,
+  "shap_explanation": {
+    "repetitive_hand_movements": 0.20,
+    "body_rocking": 0.18,
+    "head_movements": -0.03
+  }
+}

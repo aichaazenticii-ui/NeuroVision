@@ -1,0 +1,6 @@
+requests
+reportlab
+matplotlib
+pandas
+nltk
+rouge-score

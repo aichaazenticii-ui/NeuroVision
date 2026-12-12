@@ -1,0 +1,11 @@
+SCREENING RESULT
+The screening model predicted TD (Typical Development) with a confidence score of 0.85. This is not a medical diagnosis.
+
+OBSERVED BEHAVIORS
+The observed movements include 1 repetitive hand movement, 0 body rocking movements, and 2 head movements.
+
+PREDICTION EXPLANATION
+The SHAP values for repetitive hand movements (0.20) and body rocking (0.18) increase the model output for the TD class. The SHAP value for head movements (-0.03) decreases the model output for the TD class.
+
+LIMITATIONS
+The screening result is based on limited behavioral observations. The confidence score does not represent clinical certainty. Further professional evaluation may be required.

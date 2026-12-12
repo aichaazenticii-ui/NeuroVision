@@ -1,0 +1,11 @@
+SCREENING RESULT
+The screening model predicted ASD with a confidence score of 0.80. This is not a medical diagnosis.
+
+OBSERVED BEHAVIORS
+The observed movements include 8 repetitive hand movements, 5 body rocking movements, and 3 head movements.
+
+PREDICTION EXPLANATION
+The reported SHAP values are 0.40 for repetitive hand movements, 0.25 for body rocking, and -0.10 for head movements. However, the SHAP target class and output scale are not provided. Therefore, the available information is insufficient to reliably explain the direction of these contributions.
+
+LIMITATIONS
+The screening result is based on limited behavioral observations. The confidence score does not represent a clinical probability. The screening result cannot establish a medical diagnosis.

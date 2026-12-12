@@ -1,0 +1,19 @@
+
+{
+  "case_id": "TEST_001",
+  "video_duration_seconds": 60,
+  "movements": {
+    "repetitive_hand_movements": 8,
+    "body_rocking": 5,
+    "head_movements": 3
+  },
+  "screening_result": {
+    "prediction": "ASD",
+    "confidence": 0.80
+  },
+  "shap_explanation": {
+    "repetitive_hand_movements": 0.40,
+    "body_rocking": 0.25,
+    "head_movements": -0.10
+  }
+}
