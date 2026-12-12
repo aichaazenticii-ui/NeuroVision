@@ -1,0 +1,89 @@
+{
+  "child_id": "Subj_121",
+  "input_info": {
+    "n_clips": 121,
+    "notes": []
+  },
+  "prediction": "ASD-like pattern",
+  "probability_asd": 0.781,
+  "certainty_note": "moderately far from the decision boundary",
+  "top_features": [
+    {
+      "feature": "visible_arm_orange|variability|p90_over_clips",
+      "plain_name": "how often the arm (segment 1) is detected (within a clip: how much it changes); high end (90th percentile) across clips",
+      "feature_type": "detection_quality",
+      "value": 0.4061,
+      "missing_replaced_by_training_average": false,
+      "percentile_among_training_children": 98,
+      "effect": "toward TD-like",
+      "contribution_log_odds": -0.511
+    },
+    {
+      "feature": "average number of people in the scene",
+      "plain_name": "average number of people in the scene",
+      "feature_type": "recording_context",
+      "value": 1.4194,
+      "missing_replaced_by_training_average": false,
+      "percentile_among_training_children": 2,
+      "effect": "toward TD-like",
+      "contribution_log_odds": -0.494
+    },
+    {
+      "feature": "visible_side_blue|level|spread_over_clips",
+      "plain_name": "how often the torso side / leg (segment 2) is detected (within a clip: average level); how much it differs between clips",
+      "feature_type": "detection_quality",
+      "value": 0.2429,
+      "missing_replaced_by_training_average": false,
+      "percentile_among_training_children": 99,
+      "effect": "toward ASD-like",
+      "contribution_log_odds": 0.483
+    },
+    {
+      "feature": "visible_side_blue|level|mean_over_clips",
+      "plain_name": "how often the torso side / leg (segment 2) is detected (within a clip: average level); typical value across clips",
+      "feature_type": "detection_quality",
+      "value": 0.8908,
+      "missing_replaced_by_training_average": false,
+      "percentile_among_training_children": 1,
+      "effect": "toward ASD-like",
+      "contribution_log_odds": 0.445
+    },
+    {
+      "feature": "visible_side_teal|level|spread_over_clips",
+      "plain_name": "how often the torso side / leg (segment 1) is detected (within a clip: average level); how much it differs between clips",
+      "feature_type": "detection_quality",
+      "value": 0.1909,
+      "missing_replaced_by_training_average": false,
+      "percentile_among_training_children": 96,
+      "effect": "toward ASD-like",
+      "contribution_log_odds": 0.433
+    }
+  ],
+  "contribution_by_group_log_odds": {
+    "recording context": -0.069,
+    "movement": 0.688,
+    "body-part visibility": 0.411,
+    "scene geometry": 0.182
+  },
+  "share_of_explanation_from_recording_and_detection": 0.601,
+  "model_info": {
+    "cv_auc_training_children": 0.651,
+    "test_accuracy": 0.562,
+    "test_auc": 0.646,
+    "children_in_test": 80
+  },
+  "limitations": [
+    "Screening-research output on skeleton videos from ADOS sessions; NOT a diagnosis.",
+    "Cross-validated performance is modest (see model_info); individual outputs are uncertain.",
+    "Measures describe the whole scene (child, examiner, caregivers), not the child alone.",
+    "Recording context (number of people in the scene) and body-part visibility reflect how the video was recorded and detected, not what the child did.",
+    "Features come from colour-based skeleton parts, a coarse measurement."
+  ],
+  "rules_for_report_writer": [
+    "Only mention features listed in top_features; do not invent other evidence.",
+    "Features of type recording_context or detection_quality must NOT be described as child behaviour.",
+    "Features of type movement and scene_geometry describe the whole scene, not the child alone.",
+    "State the probability, the certainty_note, the model_info numbers and the limitations.",
+    "Never present the output as a diagnosis."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+    "case_id": "Subj_81",
+    "nlp_metrics": {},
+    "factual_consistency": {
+        "details": {
+            "prediction": true,
+            "confidence": true,
+            "no_misattribution_to_child": true,
+            "shap_average_number_of_people_in_the_scene": true,
+            "shap_detection_of_torso_leg_segment1_avg_level_spread_between_clips": true,
+            "shap_detection_of_torso_leg_segment2_avg_level_spread_between_clips": true,
+            "shap_detection_of_arm_segment2_avg_level_spread_between_clips": true,
+            "shap_share_of_frames_with_nobody_detected": true
+        },
+        "correct_facts": 8,
+        "total_facts": 8,
+        "factual_score": 1.0
+    }
+}

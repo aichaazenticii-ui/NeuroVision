@@ -1,0 +1,11 @@
+child,true_label,predicted,p_asd,repeat,correct_facts,total_facts,factual_score,misattribution_free,failed_checks
+Subj_84,ASD,TD,0.473,1,8,8,1.0,True,
+Subj_86,ASD,ASD,0.99,1,8,8,1.0,True,
+Subj_102,ASD,ASD,0.532,1,8,8,1.0,True,
+Subj_116,ASD,TD,0.326,1,8,8,1.0,True,
+Subj_92,ASD,TD,0.471,1,7,8,0.875,True,prediction
+Subj_152,TD,TD,0.376,1,8,8,1.0,True,
+Subj_146,TD,ASD,0.728,1,8,8,1.0,True,
+Subj_140,TD,ASD,0.61,1,8,8,1.0,True,
+Subj_151,TD,ASD,0.581,1,8,8,1.0,True,
+Subj_143,TD,TD,0.277,1,8,8,1.0,True,
